@@ -9,4 +9,4 @@ print("Iterating array2")
 for a in n2:
     print(a)
 resap=np.hstack((n1,n2))
-print("after joining = ",resap)
+print("after joining along rows = ",resap)

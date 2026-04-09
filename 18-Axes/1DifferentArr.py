@@ -10,6 +10,6 @@ print("Interating arra2...")
 for a in n2:
     print(a)
 
-resap=np.setdiff1d(n1,n2)
+resap=np.setdiff1d(n1,n2)  #resap=np.setdiff1d(n2,n1)
 print("difference b/w two arrays = ",resap)
 
